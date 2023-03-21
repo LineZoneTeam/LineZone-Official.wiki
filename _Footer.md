@@ -1,6 +1,7 @@
 # Credits
 ## Developer
 - Leq (Bell)
+- Marios1Gr
 
 ## Technical Supporter
 - Leq (Bell)
