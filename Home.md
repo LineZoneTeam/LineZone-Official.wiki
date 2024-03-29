@@ -1,1 +1,1 @@
-Welcome to the Adventure-of-Cube wiki!
+Welcome to the Line Zone wiki!
